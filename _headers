@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'unsafe-inline'; font-src 'self' blob: data:; img-src 'self' blob:; media-src 'self' blob:; frame-src 'self' blob: https://docs.google.com; connect-src 'self'; script-src 'sha256-dk9BXt3e+SH9PB+jhoUZBzW56FubcUDgSu0dgvJpSJ8='; frame-ancestors 'self'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
